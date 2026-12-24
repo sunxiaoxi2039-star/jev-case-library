@@ -34,11 +34,15 @@ def esc(s): return html.escape(s or '')
 def fmtv(v): return f"{v/10000:.1f}万" if v >= 10000 else str(v)
 
 # 进度存 localStorage；卡片=缩略图网格
+# 原帖已经打不开的两条（2026-12-24 逐条核过 202 条）：作者照写，不给点击
+GONE = {73, 121}
 def thumb_cell(c):
+    gone = c['n'] in GONE
+    link = '' if gone else f''' href="{c['tweet']}" target="_blank" rel="noopener"'''
     return f'''<div class="cell" onclick="mark({c['n']})" id="cell{c['n']}">
-<a class="poster" href="{c['tweet']}" target="_blank" rel="noopener"><img src="thumbs/{c['n']:03d}.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
-<a class="meta" href="{c['tweet']}" target="_blank" rel="noopener">
-  <b>{esc(c['author'])}</b><small>{esc(c['handle'])} · {fmtv(c['vn'])}人看过</small>
+<a class="poster"{link}><img src="thumbs/{c['n']:03d}.jpg" loading="lazy" alt="">{'' if gone else '<span class="play">▶</span>'}</a>
+<a class="meta"{link}>
+  <b>{esc(c['author'])}</b><small>{esc(c['handle'])} · {fmtv(c['vn'])}人看过{' · 原帖已打不开' if gone else ''}</small>
   <p>{esc(c['text'][:92])}{'…' if len(c['text'])>92 else ''}</p>
 </a>
 <span class="done" id="done{c['n']}" title="点击标记已学">✓</span>
