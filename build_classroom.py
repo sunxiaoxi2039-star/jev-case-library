@@ -36,7 +36,7 @@ def fmtv(v): return f"{v/10000:.1f}万" if v >= 10000 else str(v)
 # 进度存 localStorage；卡片=缩略图网格
 def thumb_cell(c):
     return f'''<div class="cell" onclick="mark({c['n']})" id="cell{c['n']}">
-<a class="poster" href="videos/{c['n']:03d}.mp4" target="_blank"><img src="thumbs/{c['n']:03d}.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
+<a class="poster" href="{c['tweet']}" target="_blank" rel="noopener"><img src="thumbs/{c['n']:03d}.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
 <a class="meta" href="{c['tweet']}" target="_blank" rel="noopener">
   <b>{esc(c['author'])}</b><small>{esc(c['handle'])} · {fmtv(c['vn'])}人看过</small>
   <p>{esc(c['text'][:92])}{'…' if len(c['text'])>92 else ''}</p>
@@ -126,7 +126,7 @@ footer a{{color:var(--gold2)}}
 .quickstart a{{color:#c9a86a}}
 </style></head><body><div class="wrap">
 <h1>JEV 课堂</h1>
-<p class="sub">13 节课，一节课一类用法 · 每条案例本地视频+缩略图 · 点开即看，看完点 ✓ 记进度</p>
+<p class="sub">13 节课，一节课一类用法 · 每条案例有缩略图和原帖链接 · 点开即看，看完点 ✓ 记进度</p>
 <div class="howto">
 <p><b>怎么用这个课堂：</b>从上往下，一节课一节课来。每节课先看「▶ 先看这条」视频（点开是作者的原帖），再扫一眼「▶ 再看这条」，然后去「<b>Jev 裁判台</b>」网页把那一招亲手玩一遍。</p>
 <p><b>练手作业（每节课后做）：</b>第 1 课→在 AI 对话里喊「让裁判看看 X」；第 2 课→丢给 AI 两个模型让它用裁判选；第 3 课→让 Codex 也接上裁判试一次；第 4 课→拿裁判台判「周末去哪玩」；第 5 课→让裁判给你的某个想法打分；第 6 课→让裁判判 3 条资讯好不好；第 7 课→拿裁判台试「这 3 个标题哪个好」；第 8 课→让 AI 批量判 5 件事。</p>
