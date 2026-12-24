@@ -1679,7 +1679,7 @@ footer a{color:var(--gold2)}
 </div>
 <script>
 const KEY='jev-learn-v1';
-function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
 let done=load();
 function save(){localStorage.setItem(KEY,JSON.stringify(done));upd()}
 function upd(){
