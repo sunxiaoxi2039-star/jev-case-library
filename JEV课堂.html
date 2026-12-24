@@ -28,7 +28,9 @@ h1{font-family:Georgia,"Songti SC",serif;font-size:40px;letter-spacing:2px;text-
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
 .pick{background:#0e0d16;border:1px solid var(--line);border-radius:12px;padding:14px;position:relative}
 .pick img{width:100%;border-radius:8px;display:block;aspect-ratio:16/9;object-fit:cover}
+.pick>a{position:relative;display:block}
 .pick b{display:block;margin-top:10px;font-size:14.5px}
+.pick .src{margin-left:10px;color:var(--gold2);font-size:12.5px;font-weight:400;white-space:nowrap}
 .pick small{color:var(--dim)}
 .pick p{color:#bdb6ab;font-size:13px;margin-top:6px}
 a.poster{position:relative;display:block}
@@ -47,6 +49,7 @@ details.more summary{cursor:pointer;color:var(--dim);font-size:13.5px;padding:10
 .done{position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.5);border:1px solid #4a3f66;color:#4a3f66;font-size:14px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:.2s}
 .done.on{background:var(--green);border-color:var(--green);color:#0b0b10}
 footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+footer a{color:var(--gold2)}
 @media(max-width:720px){.duo{grid-template-columns:1fr}h1{font-size:28px}}
 .quickstart{margin:14px 0;padding:12px 16px;border:1px solid #2a2f42;border-left:3px solid #c9a86a;border-radius:8px;background:#141824;font-size:13.5px;line-height:1.9}
 .quickstart code{background:rgba(255,255,255,.07);padding:1px 6px;border-radius:4px;font-size:12px}
@@ -55,7 +58,7 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <h1>JEV 课堂</h1>
 <p class="sub">13 节课，一节课一类用法 · 每条案例本地视频+缩略图 · 点开即看，看完点 ✓ 记进度</p>
 <div class="howto">
-<p><b>怎么用这个课堂：</b>从上往下，一节课一节课来。每节课先看「▶ 先看这条」视频（本地视频直接放，不用登录），再扫一眼「▶ 再看这条」，然后去「<b>Jev 裁判台</b>」网页把那一招亲手玩一遍。</p>
+<p><b>怎么用这个课堂：</b>从上往下，一节课一节课来。每节课先看「▶ 先看这条」视频（点开是作者的原帖），再扫一眼「▶ 再看这条」，然后去「<b>Jev 裁判台</b>」网页把那一招亲手玩一遍。</p>
 <p><b>练手作业（每节课后做）：</b>第 1 课→在 AI 对话里喊「让裁判看看 X」；第 2 课→丢给 AI 两个模型让它用裁判选；第 3 课→让 Codex 也接上裁判试一次；第 4 课→拿裁判台判「周末去哪玩」；第 5 课→让裁判给你的某个想法打分；第 6 课→让裁判判 3 条资讯好不好；第 7 课→拿裁判台试「这 3 个标题哪个好」；第 8 课→让 AI 批量判 5 件事。</p>
 </div>
 <div class="quickstart">
@@ -72,8 +75,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">官宣、科普、45 秒讲清它是啥——先搞清它到底是个啥：看创始人自己怎么定义它，再看两条 45 秒科普。</p>
 <div class="l-body" id="bd-intro">
   <div class="duo">
-    <div class="pick"><a href="videos/108.mp4" target="_blank"><img src="thumbs/108.jpg"><span class="play big">▶ 先看这条</span></a><b>Diogo Almeida</b><small>@CompleteSkeptic · 3460.4万人看过</small><p>在共同发明ChatGPT后，我不断问自己：为什么超人聊天模型没有导致AGI？ 过去两年，我一直在秘密开发一种新的模型训练方法（RLCD），以及我们今天发布的一种新型前沿人工智能模型：Jev ·快20- 200倍 ·便宜4</p></div>
-    <div class="pick"><a href="videos/156.mp4" target="_blank"><img src="thumbs/156.jpg"><span class="play big">▶ 再看这条</span></a><b>Matija Sosic</b><small>@MatijaSosic · 140.9万人看过</small><p>这是Jev上的45秒TL;DR。 我发现核心想法非常简单，但视频让它真的很难理解。 希望您发现这对您有帮助。https://t.co/KtSKlEMVL3</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2099925682726002904" target="_blank" rel="noopener"><img src="thumbs/108.jpg"><span class="play big">▶ 先看这条</span></a><b>Diogo Almeida<a class="src" href="https://x.com/i/web/status/2099925682726002904" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@CompleteSkeptic · 3460.4万人看过</small><p>在共同发明ChatGPT后，我不断问自己：为什么超人聊天模型没有导致AGI？ 过去两年，我一直在秘密开发一种新的模型训练方法（RLCD），以及我们今天发布的一种新型前沿人工智能模型：Jev ·快20- 200倍 ·便宜4</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100190746389135772" target="_blank" rel="noopener"><img src="thumbs/156.jpg"><span class="play big">▶ 再看这条</span></a><b>Matija Sosic<a class="src" href="https://x.com/i/web/status/2100190746389135772" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@MatijaSosic · 140.9万人看过</small><p>这是Jev上的45秒TL;DR。 我发现核心想法非常简单，但视频让它真的很难理解。 希望您发现这对您有帮助。https://t.co/KtSKlEMVL3</p></div>
   </div>
   <details class="more"><summary>本类还有 32 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(19)" id="cell19">
 <a class="poster" href="videos/019.mp4" target="_blank"><img src="thumbs/019.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -325,8 +328,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">判断任务该派给谁：路由模型、挑技能、分工——它最常见的活：当调度员。看 Slack agent 怎么被它提速一倍，再看 90 个 skill 怎么自动选对。</p>
 <div class="l-body" id="bd-router">
   <div class="duo">
-    <div class="pick"><a href="videos/199.mp4" target="_blank"><img src="thumbs/199.jpg"><span class="play big">▶ 先看这条</span></a><b>John Yeo</b><small>@johnyeo_ · 4900人看过</small><p>Jev让我们的Slack代理速度提高了2倍️ 我们的代理可能会相当慢，因为它需要阅读技能并弄清楚要调用哪些工具。 我们使用@typesafeai的新模型来加速这一过程，首先向它传递提示，并在将其交给代理之前对要使用的最佳</p></div>
-    <div class="pick"><a href="videos/093.mp4" target="_blank"><img src="thumbs/093.jpg"><span class="play big">▶ 再看这条</span></a><b>Lomesh Dutta</b><small>@lomeshdutta · 1800人看过</small><p>刚刚黑了一个有趣的小项目- Skill Router（开放源代码）使用Claude和Jev @typesafeai 为什么？我安装了约90个Claude Code技能，并使用了大约5个技能。其余的都很好，我只是忘记了它们</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100987661926252737" target="_blank" rel="noopener"><img src="thumbs/199.jpg"><span class="play big">▶ 先看这条</span></a><b>John Yeo<a class="src" href="https://x.com/i/web/status/2100987661926252737" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@johnyeo_ · 4900人看过</small><p>Jev让我们的Slack代理速度提高了2倍️ 我们的代理可能会相当慢，因为它需要阅读技能并弄清楚要调用哪些工具。 我们使用@typesafeai的新模型来加速这一过程，首先向它传递提示，并在将其交给代理之前对要使用的最佳</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100833655518367871" target="_blank" rel="noopener"><img src="thumbs/093.jpg"><span class="play big">▶ 再看这条</span></a><b>Lomesh Dutta<a class="src" href="https://x.com/i/web/status/2100833655518367871" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@lomeshdutta · 1800人看过</small><p>刚刚黑了一个有趣的小项目- Skill Router（开放源代码）使用Claude和Jev @typesafeai 为什么？我安装了约90个Claude Code技能，并使用了大约5个技能。其余的都很好，我只是忘记了它们</p></div>
   </div>
   <details class="more"><summary>本类还有 18 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(20)" id="cell20">
 <a class="poster" href="videos/020.mp4" target="_blank"><img src="thumbs/020.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -480,8 +483,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">Claude Code / PR 评审 / 自动化测试里的加速器——程序员的活：PR 评审便宜 200 倍、给代码质量打分——Jev 评审 MCP 就是这类。</p>
 <div class="l-body" id="bd-coding">
   <div class="duo">
-    <div class="pick"><a href="videos/074.mp4" target="_blank"><img src="thumbs/074.jpg"><span class="play big">▶ 先看这条</span></a><b>Paolo Rosson</b><small>@redp314 · 33.1万人看过</small><p>让Jev审查了我的公关。比Claude便宜约200倍，半秒内即可回复 视频中的6个真实PR。每人0.00007美元。1，000 PR = 7美分，Opus 5约为14.50美元 paste a diff → ONE ca</p></div>
-    <div class="pick"><a href="videos/069.mp4" target="_blank"><img src="thumbs/069.jpg"><span class="play big">▶ 再看这条</span></a><b>Niaz Morshed</b><small>@niazmorshed_ · 4.4万人看过</small><p>建立&#x27; jev-review &#x27;@typesafeai 这是一个实验性的、本地优先的LCP插件，为编码代理提供跨不同指标的评分质量反馈循环。 特工在工作时致电jev，获得评分，进行改进，并重复循环 尝试以下网址https</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100585126652481915" target="_blank" rel="noopener"><img src="thumbs/074.jpg"><span class="play big">▶ 先看这条</span></a><b>Paolo Rosson<a class="src" href="https://x.com/i/web/status/2100585126652481915" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@redp314 · 33.1万人看过</small><p>让Jev审查了我的公关。比Claude便宜约200倍，半秒内即可回复 视频中的6个真实PR。每人0.00007美元。1，000 PR = 7美分，Opus 5约为14.50美元 paste a diff → ONE ca</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100465662867218857" target="_blank" rel="noopener"><img src="thumbs/069.jpg"><span class="play big">▶ 再看这条</span></a><b>Niaz Morshed<a class="src" href="https://x.com/i/web/status/2100465662867218857" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@niazmorshed_ · 4.4万人看过</small><p>建立&#x27; jev-review &#x27;@typesafeai 这是一个实验性的、本地优先的LCP插件，为编码代理提供跨不同指标的评分质量反馈循环。 特工在工作时致电jev，获得评分，进行改进，并重复循环 尝试以下网址https</p></div>
   </div>
   <details class="more"><summary>本类还有 10 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(27)" id="cell27">
 <a class="poster" href="videos/027.mp4" target="_blank"><img src="thumbs/027.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -579,8 +582,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">Browser Use、Computer Use、语音操作 Mac——亲手点：「Jev Use」对比视频（就是它把 Codex 变快）+ 7 秒找航班。这是最容易亲眼看到效果的一类。</p>
 <div class="l-body" id="bd-browser">
   <div class="duo">
-    <div class="pick"><a href="videos/186.mp4" target="_blank"><img src="thumbs/186.jpg"><span class="play big">▶ 先看这条</span></a><b>Sac</b><small>@Saccc_c · 14.5万人看过</small><p>卧槽，居然真有比Codex内置computer use更快的操作电脑的方式 我尝试用Codex+Jev打造了一个加强版computer use，我称之为「Jev Use」。比内置的更快更丝滑，token消耗却差不多 下面</p></div>
-    <div class="pick"><a href="videos/026.mp4" target="_blank"><img src="thumbs/026.jpg"><span class="play big">▶ 再看这条</span></a><b>Gregor Zunic</b><small>@gregpr07 · 248.9万人看过</small><p>突破：浏览器使用+ Jev =超快收件箱 发现航班需要7秒，只需0.0039美元 &amp;gt;每一步都有新的行动空间 &amp;gt;多姆状态空间 &amp;gt;LLM小型回退到类型 (this视频速度为1倍（顺便说一句） 构建了一个小型</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100864907046768890" target="_blank" rel="noopener"><img src="thumbs/186.jpg"><span class="play big">▶ 先看这条</span></a><b>Sac<a class="src" href="https://x.com/i/web/status/2100864907046768890" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@Saccc_c · 14.5万人看过</small><p>卧槽，居然真有比Codex内置computer use更快的操作电脑的方式 我尝试用Codex+Jev打造了一个加强版computer use，我称之为「Jev Use」。比内置的更快更丝滑，token消耗却差不多 下面</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100411066966749359" target="_blank" rel="noopener"><img src="thumbs/026.jpg"><span class="play big">▶ 再看这条</span></a><b>Gregor Zunic<a class="src" href="https://x.com/i/web/status/2100411066966749359" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@gregpr07 · 248.9万人看过</small><p>突破：浏览器使用+ Jev =超快收件箱 发现航班需要7秒，只需0.0039美元 &amp;gt;每一步都有新的行动空间 &amp;gt;多姆状态空间 &amp;gt;LLM小型回退到类型 (this视频速度为1倍（顺便说一句） 构建了一个小型</p></div>
   </div>
   <details class="more"><summary>本类还有 16 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(13)" id="cell13">
 <a class="poster" href="videos/013.mp4" target="_blank"><img src="thumbs/013.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -720,8 +723,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">马里奥、火箭、特斯拉 FSD——炫技主战场——上手门槛最低：看中文博主杀戮尖塔代打，再看一小时重建特斯拉 FSD。</p>
 <div class="l-body" id="bd-game">
   <div class="duo">
-    <div class="pick"><a href="videos/067.mp4" target="_blank"><img src="thumbs/067.jpg"><span class="play big">▶ 先看这条</span></a><b>paulwei</b><small>@coolish · 22.5万人看过</small><p>昨天出的 https://t.co/6eiMFaJTrj Jev 模型 适合高频决策，那岂不又是适合打游戏？ 之前用 GPT-6 Astra 代打杀戮尖塔2 能力强但速度慢。 我刚实测用 Jev 打，行动思考只需 0.7</p></div>
-    <div class="pick"><a href="videos/071.mp4" target="_blank"><img src="thumbs/071.jpg"><span class="play big">▶ 再看这条</span></a><b>Justin Schroeder</b><small>@jpschroeder · 55.6万人看过</small><p>我用Jev在不到一个小时的时间里重建了特斯拉全自动驾驶。 该模型完全解锁。https://t.co/mUrvaFrlQ7</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100570517954838897" target="_blank" rel="noopener"><img src="thumbs/067.jpg"><span class="play big">▶ 先看这条</span></a><b>paulwei<a class="src" href="https://x.com/i/web/status/2100570517954838897" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@coolish · 22.5万人看过</small><p>昨天出的 https://t.co/6eiMFaJTrj Jev 模型 适合高频决策，那岂不又是适合打游戏？ 之前用 GPT-6 Astra 代打杀戮尖塔2 能力强但速度慢。 我刚实测用 Jev 打，行动思考只需 0.7</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100347770867458384" target="_blank" rel="noopener"><img src="thumbs/071.jpg"><span class="play big">▶ 再看这条</span></a><b>Justin Schroeder<a class="src" href="https://x.com/i/web/status/2100347770867458384" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@jpschroeder · 55.6万人看过</small><p>我用Jev在不到一个小时的时间里重建了特斯拉全自动驾驶。 该模型完全解锁。https://t.co/mUrvaFrlQ7</p></div>
   </div>
   <details class="more"><summary>本类还有 28 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(1)" id="cell1">
 <a class="poster" href="videos/001.mp4" target="_blank"><img src="thumbs/001.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -945,8 +948,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">有人赚钱，有人真钱止损——含翻车实录——真金实银：看 104 万人围观的买卖机器人，再看中文解读「为啥交易只需要判断」。</p>
 <div class="l-body" id="bd-trading">
   <div class="duo">
-    <div class="pick"><a href="videos/104.mp4" target="_blank"><img src="thumbs/104.jpg"><span class="play big">▶ 先看这条</span></a><b>Jarrod Watts</b><small>@jarrodwatts · 104.6万人看过</small><p>我和Jev一起开发了一个交易机器人！ Jev根据资产对的价格信息决定是否应该“买入”或“卖出”，并执行真实交易。 它使用Monad每300 ms块在Kuru的链上订单簿上下订单。 演示链接| https://t.co/v</p></div>
-    <div class="pick"><a href="videos/014.mp4" target="_blank"><img src="thumbs/014.jpg"><span class="play big">▶ 再看这条</span></a><b>比特币橙子Trader</b><small>@oragnes · 63.5万人看过</small><p>卧槽，JEV 的出现很可能就是自动智能交易的起点。 昨天JEV在AI 圈刷屏，今天 Monad 工程师就用JEV做了一个自动交易机器人。 实时读取 MON/USDC 价格，JEV 不负责写分析报告，也不跟你解释一堆逻辑，</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100356151468585346" target="_blank" rel="noopener"><img src="thumbs/104.jpg"><span class="play big">▶ 先看这条</span></a><b>Jarrod Watts<a class="src" href="https://x.com/i/web/status/2100356151468585346" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@jarrodwatts · 104.6万人看过</small><p>我和Jev一起开发了一个交易机器人！ Jev根据资产对的价格信息决定是否应该“买入”或“卖出”，并执行真实交易。 它使用Monad每300 ms块在Kuru的链上订单簿上下订单。 演示链接| https://t.co/v</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100400215245377895" target="_blank" rel="noopener"><img src="thumbs/014.jpg"><span class="play big">▶ 再看这条</span></a><b>比特币橙子Trader<a class="src" href="https://x.com/i/web/status/2100400215245377895" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@oragnes · 63.5万人看过</small><p>卧槽，JEV 的出现很可能就是自动智能交易的起点。 昨天JEV在AI 圈刷屏，今天 Monad 工程师就用JEV做了一个自动交易机器人。 实时读取 MON/USDC 价格，JEV 不负责写分析报告，也不跟你解释一堆逻辑，</p></div>
   </div>
   <details class="more"><summary>本类还有 4 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(14)" id="cell14">
 <a class="poster" href="videos/014.mp4" target="_blank"><img src="thumbs/014.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -1002,8 +1005,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">意图标注、广告跳过、辩论测谎——防骗工具：给 X 帖子自动标注「诱导/挑拨/推销」，自动跳过 YouTube 广告。</p>
 <div class="l-body" id="bd-guard">
   <div class="duo">
-    <div class="pick"><a href="videos/003.mp4" target="_blank"><img src="thumbs/003.jpg"><span class="play big">▶ 先看这条</span></a><b>yishan</b><small>@tspy · 7100人看过</small><p>昨晚申请的 Typesafe AI 账号，半夜已通过审批！ 幸运之星在此感谢 @typesafeai @CompleteSkeptic 今天抽空写了个 Chrome 插件，通过 Jev 标注 X 平台中帖子内容的意图和概</p></div>
-    <div class="pick"><a href="videos/015.mp4" target="_blank"><img src="thumbs/015.jpg"><span class="play big">▶ 再看这条</span></a><b>Tony Dinh</b><small>@tdinh_me · 5.5万人看过</small><p>在试用Jev时，我制作了一个Chrome扩展程序，它： - 收听您的YouTube音频（可选） - 检测是否进入赞助商细分 - 跳过它&#x27;&amp;#39;&#x27;&amp;#39;️ - 全部实时进行，每个视频的成本约为0.005美元 原型项</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100864234523685146" target="_blank" rel="noopener"><img src="thumbs/003.jpg"><span class="play big">▶ 先看这条</span></a><b>yishan<a class="src" href="https://x.com/i/web/status/2100864234523685146" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@tspy · 7100人看过</small><p>昨晚申请的 Typesafe AI 账号，半夜已通过审批！ 幸运之星在此感谢 @typesafeai @CompleteSkeptic 今天抽空写了个 Chrome 插件，通过 Jev 标注 X 平台中帖子内容的意图和概</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100793777103466615" target="_blank" rel="noopener"><img src="thumbs/015.jpg"><span class="play big">▶ 再看这条</span></a><b>Tony Dinh<a class="src" href="https://x.com/i/web/status/2100793777103466615" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@tdinh_me · 5.5万人看过</small><p>在试用Jev时，我制作了一个Chrome扩展程序，它： - 收听您的YouTube音频（可选） - 检测是否进入赞助商细分 - 跳过它&#x27;&amp;#39;&#x27;&amp;#39;️ - 全部实时进行，每个视频的成本约为0.005美元 原型项</p></div>
   </div>
   <details class="more"><summary>本类还有 7 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(3)" id="cell3">
 <a class="poster" href="videos/003.mp4" target="_blank"><img src="thumbs/003.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -1080,8 +1083,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">广告拆解、线索打分、竞品监测——营销团队的主战场——营销增长线的活：40 秒拆 724 条广告 + 19 秒分类完竞品 1891 条广告，只要 12 美分。</p>
 <div class="l-body" id="bd-growth">
   <div class="duo">
-    <div class="pick"><a href="videos/170.mp4" target="_blank"><img src="thumbs/170.jpg"><span class="play big">▶ 先看这条</span></a><b>Matthew Berman</b><small>@TheMattBerman · 63.5万人看过</small><p>杰夫疯了。 在40秒内，它分解了来自37个品牌的724个直播广告。 每个钩子每一种格式。报价. cta。意识阶段。着陆页不匹配。使用了9美分的代币。 (will在@stealads + mcp中可用）https://t.</p></div>
-    <div class="pick"><a href="videos/128.mp4" target="_blank"><img src="thumbs/128.jpg"><span class="play big">▶ 再看这条</span></a><b>Stav Zilbershtein</b><small>@mightyking · 15.6万人看过</small><p>JEV对于竞争对手的研究来说太疯狂了！ 我们给了它Resilia的广告库 它在19秒内分类了1，891个广告，价格为0.12美元 顾客旅程步骤+广告风格 以及对账户的完整深入分析 即将登陆Maxfusion LCP ht</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100654891756589230" target="_blank" rel="noopener"><img src="thumbs/170.jpg"><span class="play big">▶ 先看这条</span></a><b>Matthew Berman<a class="src" href="https://x.com/i/web/status/2100654891756589230" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@TheMattBerman · 63.5万人看过</small><p>杰夫疯了。 在40秒内，它分解了来自37个品牌的724个直播广告。 每个钩子每一种格式。报价. cta。意识阶段。着陆页不匹配。使用了9美分的代币。 (will在@stealads + mcp中可用）https://t.</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100939189869002819" target="_blank" rel="noopener"><img src="thumbs/128.jpg"><span class="play big">▶ 再看这条</span></a><b>Stav Zilbershtein<a class="src" href="https://x.com/i/web/status/2100939189869002819" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@mightyking · 15.6万人看过</small><p>JEV对于竞争对手的研究来说太疯狂了！ 我们给了它Resilia的广告库 它在19秒内分类了1，891个广告，价格为0.12美元 顾客旅程步骤+广告风格 以及对账户的完整深入分析 即将登陆Maxfusion LCP ht</p></div>
   </div>
   <details class="more"><summary>本类还有 10 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(8)" id="cell8">
 <a class="poster" href="videos/008.mp4" target="_blank"><img src="thumbs/008.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -1179,8 +1182,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">论文、邮件、税务单、人民日报——批量打标签——批量打标签：1018 篇论文 8 美分、3000 款零食 28 秒。信源打分、商品打标这类活就这么干。</p>
 <div class="l-body" id="bd-data">
   <div class="duo">
-    <div class="pick"><a href="videos/066.mp4" target="_blank"><img src="thumbs/066.jpg"><span class="play big">▶ 先看这条</span></a><b>Hassan</b><small>@nutlope · 15.9万人看过</small><p>我使用Jev对1，018篇人工智能研究论文进行了分类。 结果：总成本为0.08美元，每张纸张的端到端延迟中位数为256 ms。 管道是： 1.使用DeepSeek V4 Flash总结每份论文 2.将标题+摘要+ 24个</p></div>
-    <div class="pick"><a href="videos/011.mp4" target="_blank"><img src="thumbs/011.jpg"><span class="play big">▶ 再看这条</span></a><b>Nikunj Kothari</b><small>@nikunj · 1.6万人看过</small><p>Jev在www.example.com上以多个标准在28秒内以0.11美元的价格为3000https://t.co/c9O6uTyiUK儿童零食https://t.co/KSiodPdZHT🤯</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100426999546184123" target="_blank" rel="noopener"><img src="thumbs/066.jpg"><span class="play big">▶ 先看这条</span></a><b>Hassan<a class="src" href="https://x.com/i/web/status/2100426999546184123" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@nutlope · 15.9万人看过</small><p>我使用Jev对1，018篇人工智能研究论文进行了分类。 结果：总成本为0.08美元，每张纸张的端到端延迟中位数为256 ms。 管道是： 1.使用DeepSeek V4 Flash总结每份论文 2.将标题+摘要+ 24个</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2101006585481073093" target="_blank" rel="noopener"><img src="thumbs/011.jpg"><span class="play big">▶ 再看这条</span></a><b>Nikunj Kothari<a class="src" href="https://x.com/i/web/status/2101006585481073093" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@nikunj · 1.6万人看过</small><p>Jev在www.example.com上以多个标准在28秒内以0.11美元的价格为3000https://t.co/c9O6uTyiUK儿童零食https://t.co/KSiodPdZHT🤯</p></div>
   </div>
   <details class="more"><summary>本类还有 10 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(11)" id="cell11">
 <a class="poster" href="videos/011.mp4" target="_blank"><img src="thumbs/011.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -1278,8 +1281,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">表格、幻灯片、Figma、文件夹管家——办公搭档：预测式表格、演讲自动翻页——「谁都能当乔布斯」。</p>
 <div class="l-body" id="bd-maker">
   <div class="duo">
-    <div class="pick"><a href="videos/197.mp4" target="_blank"><img src="thumbs/197.jpg"><span class="play big">▶ 先看这条</span></a><b>nader dabit</b><small>@dabit3 · 15.8万人看过</small><p>另一个疯狂的@typesafeai Jev例子： 预测电子表格 电子表格重新计算数字，而不是意义。杰夫读到了意图。 在列的顶部输入“紧急”，当您输入时，它会发现您希望每一行在约100 ms内从“无需后续行动”到“紧急”评</p></div>
-    <div class="pick"><a href="videos/094.mp4" target="_blank"><img src="thumbs/094.jpg"><span class="play big">▶ 再看这条</span></a><b>Rinte</b><small>@rinte0321 · 4.7万人看过</small><p>Jev示威2 根据演讲内容自动显示幻灯片。 它会自动显示与你所谈论的内容匹配的幻灯片。你可以在不触摸PC或指针的情况下查看页面，这可能意味着任何人都可以成为乔布斯吗？ 我很兴奋地看到，只有快速、廉价才能做到的事情竟然会扩</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100780008193020049" target="_blank" rel="noopener"><img src="thumbs/197.jpg"><span class="play big">▶ 先看这条</span></a><b>nader dabit<a class="src" href="https://x.com/i/web/status/2100780008193020049" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@dabit3 · 15.8万人看过</small><p>另一个疯狂的@typesafeai Jev例子： 预测电子表格 电子表格重新计算数字，而不是意义。杰夫读到了意图。 在列的顶部输入“紧急”，当您输入时，它会发现您希望每一行在约100 ms内从“无需后续行动”到“紧急”评</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100749640866165092" target="_blank" rel="noopener"><img src="thumbs/094.jpg"><span class="play big">▶ 再看这条</span></a><b>Rinte<a class="src" href="https://x.com/i/web/status/2100749640866165092" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@rinte0321 · 4.7万人看过</small><p>Jev示威2 根据演讲内容自动显示幻灯片。 它会自动显示与你所谈论的内容匹配的幻灯片。你可以在不触摸PC或指针的情况下查看页面，这可能意味着任何人都可以成为乔布斯吗？ 我很兴奋地看到，只有快速、廉价才能做到的事情竟然会扩</p></div>
   </div>
   <details class="more"><summary>本类还有 14 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(2)" id="cell2">
 <a class="poster" href="videos/002.mp4" target="_blank"><img src="thumbs/002.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -1405,8 +1408,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">机械臂、无人机、MuJoCo 仿真——硬件世界：机械臂自己想到用钩子够方块；一句话下目标的机器人任务。</p>
 <div class="l-body" id="bd-robot">
   <div class="duo">
-    <div class="pick"><a href="videos/201.mp4" target="_blank"><img src="thumbs/201.jpg"><span class="play big">▶ 先看这条</span></a><b>gabrycina</b><small>@gabrycina · 4200人看过</small><p>我给了杰夫一只机器人手臂。 目标：绿框中的红色立方体。 陷阱：立方体遥不可及。 它抓起一个挂钩，将立方体拖得更近，放下挂钩，完成了工作。工具的使用从未被编程，模型刚刚决定。 速度足以运行机器人收件箱 @CompleteS</p></div>
-    <div class="pick"><a href="videos/062.mp4" target="_blank"><img src="thumbs/062.jpg"><span class="play big">▶ 再看这条</span></a><b>TaraT</b><small>@tarat_211 · 1800人看过</small><p>使用@typesafeai API执行零射击机器人任务 用简单的英语给它一个目标。 Jev链接了一组硬编码的基元。 手臂做的事情。 无需培训。更多信息请访问https://t.co/zp8dSy40SW</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100545285659480128" target="_blank" rel="noopener"><img src="thumbs/201.jpg"><span class="play big">▶ 先看这条</span></a><b>gabrycina<a class="src" href="https://x.com/i/web/status/2100545285659480128" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@gabrycina · 4200人看过</small><p>我给了杰夫一只机器人手臂。 目标：绿框中的红色立方体。 陷阱：立方体遥不可及。 它抓起一个挂钩，将立方体拖得更近，放下挂钩，完成了工作。工具的使用从未被编程，模型刚刚决定。 速度足以运行机器人收件箱 @CompleteS</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100523142754050072" target="_blank" rel="noopener"><img src="thumbs/062.jpg"><span class="play big">▶ 再看这条</span></a><b>TaraT<a class="src" href="https://x.com/i/web/status/2100523142754050072" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@tarat_211 · 1800人看过</small><p>使用@typesafeai API执行零射击机器人任务 用简单的英语给它一个目标。 Jev链接了一组硬编码的基元。 手臂做的事情。 无需培训。更多信息请访问https://t.co/zp8dSy40SW</p></div>
   </div>
   <details class="more"><summary>本类还有 3 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(23)" id="cell23">
 <a class="poster" href="videos/023.mp4" target="_blank"><img src="thumbs/023.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -1455,8 +1458,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">逼它画画写字、电车难题——看极限在哪——边界测试：它真的不会写字？让它画画、玩电车难题，看极限在哪。</p>
 <div class="l-body" id="bd-hack">
   <div class="duo">
-    <div class="pick"><a href="videos/195.mp4" target="_blank"><img src="thumbs/195.jpg"><span class="play big">▶ 先看这条</span></a><b>Anshu</b><small>@anshuc · 30.2万人看过</small><p>Jev可以通过并行预测每个像素来绘制图片https://t.co/IOwwmr07cm</p></div>
-    <div class="pick"><a href="videos/080.mp4" target="_blank"><img src="thumbs/080.jpg"><span class="play big">▶ 再看这条</span></a><b>Max Rovensky</b><small>@MaxRovensky · 20.7万人看过</small><p>jev决定在解决电车问题时牺牲一个人来拯救机器人https://t.co/vLBwgLYduk</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100246929611411501" target="_blank" rel="noopener"><img src="thumbs/195.jpg"><span class="play big">▶ 先看这条</span></a><b>Anshu<a class="src" href="https://x.com/i/web/status/2100246929611411501" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@anshuc · 30.2万人看过</small><p>Jev可以通过并行预测每个像素来绘制图片https://t.co/IOwwmr07cm</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100706874173575199" target="_blank" rel="noopener"><img src="thumbs/080.jpg"><span class="play big">▶ 再看这条</span></a><b>Max Rovensky<a class="src" href="https://x.com/i/web/status/2100706874173575199" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@MaxRovensky · 20.7万人看过</small><p>jev决定在解决电车问题时牺牲一个人来拯救机器人https://t.co/vLBwgLYduk</p></div>
   </div>
   <details class="more"><summary>本类还有 18 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(7)" id="cell7">
 <a class="poster" href="videos/007.mp4" target="_blank"><img src="thumbs/007.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -1610,8 +1613,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 <p class="l-desc">不等审批：OpenRouter、开源复刻、本地版——退路：不等审批怎么玩（OpenRouter beta）、开源复刻版现在就能调。</p>
 <div class="l-body" id="bd-eco">
   <div class="duo">
-    <div class="pick"><a href="videos/158.mp4" target="_blank"><img src="thumbs/158.jpg"><span class="play big">▶ 先看这条</span></a><b>OpenRouter</b><small>@OpenRouter · 41.5万人看过</small><p>Jev by @typesafeai现已在OpenRouter上进行测试。 Jev是System One车型。它不会生成文本，而是获取应用程序的状态加上输入的问题，并返回带有可能性的输入决定。没有SON提示、解析层，也没</p></div>
-    <div class="pick"><a href="videos/159.mp4" target="_blank"><img src="thumbs/159.jpg"><span class="play big">▶ 再看这条</span></a><b>Eric Zhang</b><small>@ekzhang1 · 11.0万人看过</small><p>受@typesafeai的启发，这是一个可供使用的与Jev兼容的公共API 它运行类似的开放模型（Qwen 3.6 - 35 B-A3 B），并且仅使用SGLang基数缓存来保留预填充重用/非常快速的并行系统生成-64个</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100744709589316009" target="_blank" rel="noopener"><img src="thumbs/158.jpg"><span class="play big">▶ 先看这条</span></a><b>OpenRouter<a class="src" href="https://x.com/i/web/status/2100744709589316009" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@OpenRouter · 41.5万人看过</small><p>Jev by @typesafeai现已在OpenRouter上进行测试。 Jev是System One车型。它不会生成文本，而是获取应用程序的状态加上输入的问题，并返回带有可能性的输入决定。没有SON提示、解析层，也没</p></div>
+    <div class="pick"><a href="https://x.com/i/web/status/2100651678110515383" target="_blank" rel="noopener"><img src="thumbs/159.jpg"><span class="play big">▶ 再看这条</span></a><b>Eric Zhang<a class="src" href="https://x.com/i/web/status/2100651678110515383" target="_blank" rel="noopener">看原帖 ↗</a></b><small>@ekzhang1 · 11.0万人看过</small><p>受@typesafeai的启发，这是一个可供使用的与Jev兼容的公共API 它运行类似的开放模型（Qwen 3.6 - 35 B-A3 B），并且仅使用SGLang基数缓存来保留预填充重用/非常快速的并行系统生成-64个</p></div>
   </div>
   <details class="more"><summary>本类还有 6 条（点开墙）</summary><div class="grid"><div class="cell" onclick="mark(17)" id="cell17">
 <a class="poster" href="videos/017.mp4" target="_blank"><img src="thumbs/017.jpg" loading="lazy" alt=""><span class="play">▶</span></a>
@@ -1672,7 +1675,7 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;paddi
 </div></div></details>
 </div>
 </section>
-<footer>视频与数据来自向明的 JEV 案例库（非官方）· 面板：社区整理 · 2026-09-21 · 202 条案例 · 每节课点开还能看同类全部视频</footer>
+<footer>案例数据与缩略图整理自 <a href="https://render.qmuse.pub/p/muse/8079593307628562/index.html" target="_blank" rel="noopener">向明 · JEV 案例库 ↗</a>（非官方；源码 <a href="https://github.com/Hiwoniu/Jev-Case" target="_blank" rel="noopener">Hiwoniu/Jev-Case ↗</a>，MIT）。帖子、视频、缩略图版权归各条原作者，点作者名看原帖。<br>面板：社区整理 · 2026-09-21 · 202 条案例 · 每节课点开还能看同类全部案例</footer>
 </div>
 <script>
 const KEY='jev-learn-v1';

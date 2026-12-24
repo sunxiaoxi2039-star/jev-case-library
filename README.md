@@ -19,4 +19,4 @@
 
 ## 许可
 
-MIT（代码）· 视频与原始案例版权归原作者所有 · 案例点评与分类整理归本仓
+MIT（代码，见 [LICENSE](LICENSE)）· 视频与原始案例版权归原作者所有，出处和上游许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) · 案例点评与分类整理归本仓

@@ -35,7 +35,7 @@ def card(c):
 def row(c):
     b = '🎬' if c['video'] else ''
     z = '🇨🇳' if c['lang']=='zh' else ''
-    return f'''<a class="row" href="{c['tweet']}" target="_blank" rel="noopener"><span class="r-idx">#{c['n']:03d}</span><span class="r-text">{esc((c['text'] or '')[:90])}</span><span class="r-meta">{b}{z} {fmtv(c['vn'])}浏览</span></a>'''
+    return f'''<a class="row" href="{c['tweet']}" target="_blank" rel="noopener"><span class="r-idx">#{c['n']:03d}</span><span class="r-by">{esc(c['handle'])}</span><span class="r-text">{esc((c['text'] or '')[:90])}</span><span class="r-meta">{b}{z} {fmtv(c['vn'])}浏览</span></a>'''
 
 sections = []
 for key in CAT_ORDER:
@@ -118,6 +118,7 @@ details.rest[open] summary::before{{content:"▾ "}}
 .row:last-child{{border-bottom:none}}
 .row:hover{{background:#1a1a26}}
 .r-idx{{color:var(--gold);font-family:Georgia,serif;font-size:11.5px;flex-shrink:0}}
+.r-by{{flex:0 0 128px;color:#d6d0c4;font-size:12.5px;overflow-wrap:anywhere}}
 .r-text{{flex:1;color:#b5afa3}}
 .r-meta{{color:var(--dim);font-size:11.5px;flex-shrink:0}}
 .caution-sec{{background:linear-gradient(180deg,#1d1210,#12121a);border:1px solid #4a2620;border-radius:16px;padding:30px 34px;margin:46px 0}}
@@ -131,7 +132,7 @@ details.rest[open] summary::before{{content:"▾ "}}
 .hw .cell a{{color:var(--gold)}}
 footer{{text-align:center;color:var(--dim);font-size:12.5px;padding:50px 0 60px;border-top:1px solid var(--line);margin-top:40px}}
 footer a{{color:var(--gold)}}
-@media(max-width:640px){{h1{{font-size:30px}}.stats{{gap:20px}}}}
+@media(max-width:640px){{h1{{font-size:30px}}.stats{{gap:20px}}.row{{flex-wrap:wrap;gap:2px 10px}}.r-by{{flex:0 1 auto}}.r-meta{{margin-left:auto}}.r-text{{order:1;flex:1 0 100%}}}}
 </style></head><body>
 <header><div class="wrap">
 <h1>JEV 正在被用来做什么</h1>

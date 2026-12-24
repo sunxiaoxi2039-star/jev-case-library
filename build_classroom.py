@@ -61,8 +61,8 @@ for key in CAT_ORDER:
 <p class="l-desc">{desc}——{lesson}</p>
 <div class="l-body" id="bd-{key}">
   <div class="duo">
-    <div class="pick"><a href="videos/{a['n']:03d}.mp4" target="_blank"><img src="thumbs/{a['n']:03d}.jpg"><span class="play big">▶ 先看这条</span></a><b>{esc(a['author'])}</b><small>{esc(a['handle'])} · {fmtv(a['vn'])}人看过</small><p>{esc(a['text'][:110])}</p></div>
-    <div class="pick"><a href="videos/{b['n']:03d}.mp4" target="_blank"><img src="thumbs/{b['n']:03d}.jpg"><span class="play big">▶ 再看这条</span></a><b>{esc(b['author'])}</b><small>{esc(b['handle'])} · {fmtv(b['vn'])}人看过</small><p>{esc(b['text'][:110])}</p></div>
+    <div class="pick"><a href="{a['tweet']}" target="_blank" rel="noopener"><img src="thumbs/{a['n']:03d}.jpg"><span class="play big">▶ 先看这条</span></a><b>{esc(a['author'])}<a class="src" href="{a['tweet']}" target="_blank" rel="noopener">看原帖 ↗</a></b><small>{esc(a['handle'])} · {fmtv(a['vn'])}人看过</small><p>{esc(a['text'][:110])}</p></div>
+    <div class="pick"><a href="{b['tweet']}" target="_blank" rel="noopener"><img src="thumbs/{b['n']:03d}.jpg"><span class="play big">▶ 再看这条</span></a><b>{esc(b['author'])}<a class="src" href="{b['tweet']}" target="_blank" rel="noopener">看原帖 ↗</a></b><small>{esc(b['handle'])} · {fmtv(b['vn'])}人看过</small><p>{esc(b['text'][:110])}</p></div>
   </div>
   <details class="more"><summary>本类还有 {len(cs)-2} 条（点开墙）</summary><div class="grid">{''.join(thumb_cell(c) for c in cs)}</div></details>
 </div>
@@ -98,7 +98,9 @@ h1{{font-family:Georgia,"Songti SC",serif;font-size:40px;letter-spacing:2px;text
 .duo{{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}}
 .pick{{background:#0e0d16;border:1px solid var(--line);border-radius:12px;padding:14px;position:relative}}
 .pick img{{width:100%;border-radius:8px;display:block;aspect-ratio:16/9;object-fit:cover}}
+.pick>a{{position:relative;display:block}}
 .pick b{{display:block;margin-top:10px;font-size:14.5px}}
+.pick .src{{margin-left:10px;color:var(--gold2);font-size:12.5px;font-weight:400;white-space:nowrap}}
 .pick small{{color:var(--dim)}}
 .pick p{{color:#bdb6ab;font-size:13px;margin-top:6px}}
 a.poster{{position:relative;display:block}}
@@ -117,6 +119,7 @@ details.more summary{{cursor:pointer;color:var(--dim);font-size:13.5px;padding:1
 .done{{position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.5);border:1px solid #4a3f66;color:#4a3f66;font-size:14px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:.2s}}
 .done.on{{background:var(--green);border-color:var(--green);color:#0b0b10}}
 footer{{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}}
+footer a{{color:var(--gold2)}}
 @media(max-width:720px){{.duo{{grid-template-columns:1fr}}h1{{font-size:28px}}}}
 .quickstart{{margin:14px 0;padding:12px 16px;border:1px solid #2a2f42;border-left:3px solid #c9a86a;border-radius:8px;background:#141824;font-size:13.5px;line-height:1.9}}
 .quickstart code{{background:rgba(255,255,255,.07);padding:1px 6px;border-radius:4px;font-size:12px}}
@@ -125,7 +128,7 @@ footer{{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;padd
 <h1>JEV 课堂</h1>
 <p class="sub">13 节课，一节课一类用法 · 每条案例本地视频+缩略图 · 点开即看，看完点 ✓ 记进度</p>
 <div class="howto">
-<p><b>怎么用这个课堂：</b>从上往下，一节课一节课来。每节课先看「▶ 先看这条」视频（本地视频直接放，不用登录），再扫一眼「▶ 再看这条」，然后去「<b>Jev 裁判台</b>」网页把那一招亲手玩一遍。</p>
+<p><b>怎么用这个课堂：</b>从上往下，一节课一节课来。每节课先看「▶ 先看这条」视频（点开是作者的原帖），再扫一眼「▶ 再看这条」，然后去「<b>Jev 裁判台</b>」网页把那一招亲手玩一遍。</p>
 <p><b>练手作业（每节课后做）：</b>第 1 课→在 AI 对话里喊「让裁判看看 X」；第 2 课→丢给 AI 两个模型让它用裁判选；第 3 课→让 Codex 也接上裁判试一次；第 4 课→拿裁判台判「周末去哪玩」；第 5 课→让裁判给你的某个想法打分；第 6 课→让裁判判 3 条资讯好不好；第 7 课→拿裁判台试「这 3 个标题哪个好」；第 8 课→让 AI 批量判 5 件事。</p>
 </div>
 <div class="quickstart">
@@ -133,7 +136,7 @@ footer{{text-align:center;color:var(--dim);font-size:12.5px;margin-top:44px;padd
 </div>
 <div class="progress"><div class="p-in"><span class="p-text" id="ptext">进度 0 / 202</span><div class="p-bar"><i id="pbar"></i></div><span class="p-text">顶部进度条 · 点卡片右上角 ✓ 记「已学」</span></div></div>
 {''.join(sections)}
-<footer>视频与数据来自向明的 JEV 案例库（非官方）· 面板：社区整理 · 2026-09-21 · 202 条案例 · 每节课点开还能看同类全部视频</footer>
+<footer>案例数据与缩略图整理自 <a href="https://render.qmuse.pub/p/muse/8079593307628562/index.html" target="_blank" rel="noopener">向明 · JEV 案例库 ↗</a>（非官方；源码 <a href="https://github.com/Hiwoniu/Jev-Case" target="_blank" rel="noopener">Hiwoniu/Jev-Case ↗</a>，MIT）。帖子、视频、缩略图版权归各条原作者，点作者名看原帖。<br>面板：社区整理 · 2026-09-21 · 202 条案例 · 每节课点开还能看同类全部案例</footer>
 </div>
 <script>
 const KEY='jev-learn-v1';
